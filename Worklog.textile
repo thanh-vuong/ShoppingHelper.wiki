@@ -14,4 +14,4 @@ Added partner on GitHub
 2016-05-06
 Project reset
 
-ChiHo: add Item classes
+ChiHo: added Item class
