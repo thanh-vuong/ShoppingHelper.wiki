@@ -13,5 +13,4 @@ Added partner on GitHub
 
 2016-05-06
 Project reset
-
-ChiHo: added Item class
+ChiHo: added "Item" class, "ShoppingList" class to store Item objects on the list.
