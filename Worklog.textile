@@ -13,4 +13,4 @@ Test AVD: Galaxy Nexus, API 15 x86 System Image
 
 2016-05-06
 [T] Project reset
-[C] Added "Item" class, "ShoppingList" class to store Item objects on the list.
+[Ch] Added "Item" class, "ShoppingList" class to store Item objects on the list.
