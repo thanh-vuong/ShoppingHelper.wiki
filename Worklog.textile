@@ -14,3 +14,7 @@ Test AVD: Galaxy Nexus, API 15 x86 System Image
 2016-05-06
 [T] Project reset
 [Ch] Added "Item" class, "ShoppingList" class to store Item objects on the list.
+
+2016-05-11
+[Ch] Added recycleview to the ShoppingListActivity.
+
