@@ -26,4 +26,14 @@ Test AVD: Galaxy Nexus, API 15 x86 System Image
 [T] Clicking on item in shopping list opens activity to edit that item
 [T] Editings in item details fragment also updates DB
 [T] Added Item Search activity
-
+TODO:
+Start with empty shopping list.
+In list activity:
+- click add menu button -> go to item search.
+- need buttons to remove item from the list.
+In search activity: 
+- type and click search -> show pager with results at the bottom
+- click add -> go back to list and add the item to the list
+- click create item -> go to item activity
+In item activity:
+- need a button to delete the item from database
