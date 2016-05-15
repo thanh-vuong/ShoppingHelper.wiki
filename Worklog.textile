@@ -1,5 +1,5 @@
 2016-04-26
-[T] Started model design
+[T][Ch] Started model design
 
 2016-04-29
 [T] Project created
@@ -23,5 +23,7 @@ Test AVD: Galaxy Nexus, API 15 x86 System Image
 [Ch] Added database. Still need to work on extraction of list item and test for saved item.
 
 2016-05-14
+[T] Clicking on item in shopping list opens activity to edit that item
 [T] Editings in item details fragment also updates DB
 [T] Added Item Search activity
+
