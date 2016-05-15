@@ -19,7 +19,9 @@ Test AVD: Galaxy Nexus, API 15 x86 System Image
 [Ch] Added recycleview to the ShoppingListActivity.
 
 2016-05-13
+[T] Integrated ZXing-based barcode scanner
 [Ch] Added database. Still need to work on extraction of list item and test for saved item.
 
 2016-05-14
+[T] Editings in item details fragment also updates DB
 [T] Added Item Search activity
