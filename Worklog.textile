@@ -20,3 +20,6 @@ Test AVD: Galaxy Nexus, API 15 x86 System Image
 
 2016-05-13
 [Ch] Added database. Still need to work on extraction of list item and test for saved item.
+
+2016-05-14
+[T] Added Item Search activity
